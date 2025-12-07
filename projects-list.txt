@@ -1,0 +1,29 @@
+To-Do App – CRUD, localStorage
+Calculator – events, functions
+Stopwatch/Timer – setInterval
+Quiz Game – arrays & objects
+Password Generator – loops, random
+Image Slider – DOM/array
+Form Validator – regex
+Typing Test – timers
+Notes App – search/filter
+Memory Game – array shuffle
+
+Intermediate
+11. Weather App – fetch API
+12. Movie Search – fetch + debounce
+13. Music Player – audio API
+14. Expense Tracker – reduce(), localStorage
+15. Drag-Drop Kanban Board – drag events
+
+Advanced
+16. Chat App UI + Fake Backend – WebSocket/callbacks/promises
+17. File Upload Manager – progress, async/await, retry
+18. Task Scheduler – callbacks + OOP task system
+19. Custom Axios Client – fetch wrapper + interceptors
+20. AI Text Summarizer UI – async/await + debounce
+21. E-commerce Cart System – OOP + localStorage + promises for fake API
+22. Real-time Crypto Dashboard – web-socket, async/await updates
+23. Authentication System – JWT mock API, promises, OOP User class
+24. Project Management App – CRUD, drag/drop, classes, modules
+25. Game: Snake / Tic-Tac-Toe AI – OOP + setInterval + logic
