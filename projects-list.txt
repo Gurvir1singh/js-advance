@@ -1,4 +1,6 @@
-To-Do App – CRUD, localStorage
+ ✅ ❌
+
+To-Do App – CRUD, localStorage 
 Calculator – events, functions
 Stopwatch/Timer – setInterval
 Quiz Game – arrays & objects
